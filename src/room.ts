@@ -212,7 +212,7 @@ export class PlatoRoom {
         this.lastTileId = tile.id ?? this.lastTileId;
         this._onTile?.(tile);
       }
-    } catch (err) {
+    } catch {
       this.handlePollError();
     }
   }

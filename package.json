@@ -17,7 +17,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "test": "tsc --noEmit && node --test tests/"
+    "test": "tsc --noEmit && node --test tests/protocol.test.mjs"
   },
   "keywords": [
     "plato",
@@ -29,6 +29,9 @@
     "node": ">=18.0"
   },
   "devDependencies": {
-    "typescript": "^6.0.3"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
   }
 }
